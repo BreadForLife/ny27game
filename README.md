@@ -23,5 +23,6 @@ I also used a few awesome sounds found on freesound:
 - [Game Over 8 (One wrong step)](https://freesound.org/people/SilverIllusionist/sounds/562103/) by SilverIllusionist ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 - [Level Up Stinger 04 - Magic Fantasy Orchestral Success](https://freesound.org/people/TommasoMotteran/sounds/879383/) by TommasoMotteran ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 - [Wood_Block_Percussion_Ui_Click_1_Processed_1](https://freesound.org/people/SignatureSoundsOrg/sounds/882367/) by SignatureSoundsOrg ([CC0](https://creativecommons.org/publicdomain/zero/1.0/))
+---
 And awesome font:
 - [Pixuf](https://erytau.itch.io/pixuf) by Erytau
